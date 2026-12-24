@@ -1,0 +1,30 @@
+A/L RESULTS MANAGEMENT SYSTEM – START HERE
+
+FILES
+1. AL_Results_Student_Database.xlsx
+   Imported student list and prepared result columns.
+
+2. AL_Results_Entry_Website.html
+   Open this file in Chrome or another modern browser to use the data-entry interface.
+
+3. Batch_10_205_records.pdf
+   Original source PDF (keep as your reference).
+
+HOW TO USE THE WEBSITE
+1. Download and extract the ZIP package.
+2. Open AL_Results_Entry_Website.html in Chrome.
+3. Use Copy beside the Index Number.
+4. Check the student's result on the official results website yourself.
+5. Compare the official name with the displayed student name.
+6. Select grades in the subject boxes and enter the District Rank.
+7. Press Save & Next.
+8. Export Excel or CSV regularly. Use Print / Save as PDF for a PDF copy.
+
+IMPORTANT LIMITATIONS
+- The uploaded PDF does not show a header row. Some source-column names are therefore provisional.
+- Six blank columns were found at the right of the table. They are currently prepared as Chemistry, Physics, Subject 3, Subject 4, Subject 5 and District Rank. Confirm the actual subject names before official data entry.
+- The PDF extraction joined wrapped text lines. Please verify names, school names, addresses and ID fields against the original PDF before relying on them.
+- The app stores entries in this browser on this device (local browser storage), not in a shared online database. Export backups regularly. Clearing browser data may remove saved entries.
+- Excel import/export in the website uses a spreadsheet library loaded from a CDN and therefore needs an internet connection. CSV export and browser printing are available as alternatives.
+- This is a local website file, not yet published on a public web address and not connected to the official examination results website.
+- Official result lookup is manual. Do not share student personal data publicly.
